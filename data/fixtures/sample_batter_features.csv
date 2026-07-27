@@ -1,0 +1,11 @@
+batter,batter_name,team,opposing_pitcher,batted_balls,avg_exit_velo,hard_hit_pct,fly_ball_pct,barrel_pct,xbh,pa,xbh_rate,matchup_exit_velo,matchup_hard_hit_pct,pitch_types_covered
+660271,Shohei Ohtani,Los Angeles Dodgers,Zack Wheeler,68,93.8,0.54,0.34,0.19,14,112,0.125,94.6,0.58,4
+605141,Mookie Betts,Los Angeles Dodgers,Zack Wheeler,61,90.1,0.44,0.30,0.12,10,108,0.093,90.9,0.46,4
+592450,Aaron Judge,New York Yankees,Tarik Skubal,55,95.9,0.60,0.38,0.24,13,95,0.137,96.4,0.62,3
+519317,Giancarlo Stanton,New York Yankees,Tarik Skubal,44,96.7,0.61,0.29,0.27,7,80,0.088,95.1,0.55,3
+665742,Juan Soto,New York Mets,Framber Valdez,58,91.4,0.47,0.31,0.15,11,102,0.108,90.2,0.44,4
+571448,Matt Olson,Atlanta Braves,Spencer Strider,60,90.8,0.45,0.36,0.14,9,99,0.091,91.5,0.48,3
+543807,Jose Ramirez,Cleveland Guardians,Corbin Burnes,63,88.9,0.39,0.28,0.10,8,105,0.076,87.4,0.35,4
+477132,Nolan Arenado,St. Louis Cardinals,Zac Gallen,50,87.2,0.33,0.24,0.07,5,90,0.056,86.8,0.31,3
+680757,Bobby Witt Jr.,Kansas City Royals,Framber Valdez,66,89.6,0.41,0.27,0.11,12,110,0.109,88.9,0.40,4
+514888,Freddie Freeman,Los Angeles Dodgers,Zack Wheeler,64,89.9,0.42,0.22,0.09,10,101,0.099,89.3,0.41,4
